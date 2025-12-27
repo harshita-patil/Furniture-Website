@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>our-work</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat&family=Oswald:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Animation CSS (AOS for scroll animation) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Add this to your CSS for styling -->
+
+    <style>
+      .sticky-header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 999;
+      }
+
+      body {
+        padding-top: 160px;
+      }
+
+      .swiper {
+        padding-bottom: 40px;
+      }
+      .swiper-slide img {
+        height: 250px;
+        width: 400px;
+        object-fit: cover;
+      }
+
+      .custom-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .custom-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      }
+      .custom-card h4 {
+        font-weight: 600;
+      }
+      .item-icon {
+        color: black;
+        margin-right: px;
+      }
+      .whatsapp-btn {
+        background-color: #25d366;
+        border: none;
+        color: white;
+        font-size: 18px;
+        padding: 12px 24px;
+        border-radius: 30px;
+      }
+      .whatsapp-btn:hover {
+        background-color: #20b858;
+      }
+
+      .gallery-card {
+        background: #fff;
+        padding: 15px;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+      }
+
+      .testimonial h5 {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+
+      .testimonial p {
+        font-style: italic;
+        color: #555;
+      }
+
+      /* Fade-in animation */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+      }
+
+      .fade-in.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sticky-header">
+      <!-- Topbar Start -->
+      <div class="container-fluid bg-dark py-3">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-6 text-center text-lg-left mb-2 mb-lg-0">
+              <div class="d-inline-flex align-items-center">
+                <a class="text-white pr-3" href="">Contact Us</a>
+                <span class="text-white">|+91 98814 03562</span>
+                <!-- <a class="text-white px-3" href="">Help</a>
+                            <span class="text-white">|</span>
+                            <a class="text-white pl-3" href="">Support</a> -->
+              </div>
+            </div>
+            <div class="col-md-6 text-center text-lg-right">
+              <div class="d-inline-flex align-items-center">
+                <a class="text-white px-3" href="">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a onclick="sendToWhatsApp()" class="text-white px-3" href="">
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+
+                <a class="text-white px-3" href="">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a class="text-white px-3" href="">
+                  <i class="fab fa-instagram"></i>
+                </a>
+                <a class="text-white pl-3" href="">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Topbar End -->
+
+      <!-- Navbar Start -->
+      <div class="container-fluid position-relative nav-bar p-0">
+        <div class="container position-relative" style="z-index: 9">
+          <nav
+            class="navbar navbar-expand-lg bg-secondary navbar-dark py-3 py-lg-0 pl-3 pl-lg-5"
+          >
+            <a href="" class="navbar-brand">
+              <h1 class="m-0 display-5 text-white">
+                <span class="text-primary">Aaradhya </span>Furniture
+              </h1>
+            </a>
+            <button
+              type="button"
+              class="navbar-toggler"
+              data-toggle="collapse"
+              data-target="#navbarCollapse"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div
+              class="collapse navbar-collapse justify-content-between px-3"
+              id="navbarCollapse"
+            >
+              <div class="navbar-nav ml-auto py-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <!-- <a href="#abouts" class="nav-item nav-link">About</a> -->
+                <!-- <a href="service.html" class="nav-item nav-link">Service</a> -->
+                <!-- <a href="#products" class="nav-item nav-link">Products</a> -->
+                <a href="our-work.html" class="nav-item nav-link"
+                  >Our Real Work</a
+                >
+                <!-- <div class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Pages</a>
+                                <div class="dropdown-menu rounded-0 m-0">
+                                    <a href="blog.html" class="dropdown-item">Blog Grid</a>
+                                    <a href="single.html" class="dropdown-item">Blog Detail</a>
+                                </div>
+                            </div> -->
+                <!-- <a href="contact.html" class="nav-item nav-link">Contact</a> -->
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <!-- Navbar End -->
+    </div>
+
+    <!-- Under Nav Start -->
+    <div class="container-fluid bg-white py-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 text-left mb-3 mb-lg-0">
+            <div class="d-inline-flex text-left">
+              <h1
+                class="flaticon-office font-weight-normal text-primary m-0 mr-3"
+              ></h1>
+              <div class="d-flex flex-column">
+                <h5>Our Shop</h5>
+                <p class="m-0">
+                  Sr.No. 14, Near Sai Industries, Gujarwadi Road,Mangadewadi,
+                  Katraj, Pune
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 text-left text-lg-center mb-3 mb-lg-0">
+            <div class="d-inline-flex text-left">
+              <h1
+                class="flaticon-email font-weight-normal text-primary m-0 mr-3"
+              ></h1>
+              <div class="d-flex flex-column">
+                <h5>Email Us</h5>
+                <p class="m-0">aradhya.om27@gmail.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 text-left text-lg-right mb-3 mb-lg-0">
+            <div class="d-inline-flex text-left">
+              <h1
+                class="flaticon-telephone font-weight-normal text-primary m-0 mr-3"
+              ></h1>
+              <div class="d-flex flex-column">
+                <h5>Call Us</h5>
+                <p class="m-0">+91 98814 03562</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Under Nav End -->
+
+    <section class="real-work py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5" data-aos="fade-up">Our Real Work</h2>
+
+        <!-- === Category: TV Unit === -->
+        <h4 class="mb-3" data-aos="fade-right">TV Unit</h4>
+        <div class="swiper mySwiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/tv-wall.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/tv-wall1.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/tv-wall2.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/tv-wall3.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/tv-wall4.png" class="img-fluid rounded shadow" />
+            </div>
+          </div>
+          <!-- Arrows -->
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+
+        <!-- === Category: Kitchen === -->
+        <h4 class="mt-5 mb-3" data-aos="fade-right">Kitchen</h4>
+        <div class="swiper mySwiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/kitchan1.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/kitchan2.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/kitchan3.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/kitchan4.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/kitchan5.png" class="img-fluid rounded shadow" />
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+
+        <!-- === Category: wardrobe === -->
+        <h4 class="mt-5 mb-3" data-aos="fade-right">Wardrobes</h4>
+        <div class="swiper mySwiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/wardrobe11.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe22.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe33.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe44.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe5.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe6.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe7.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/wardrobe8.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/almari1.png" class="img-fluid rounded shadow" />
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+
+        <!-- === Category: Bed === -->
+        <h4 class="mt-5 mb-3" data-aos="fade-right">Bed</h4>
+        <div class="swiper mySwiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="img/bed1.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/bed11.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/bed2.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/bed22.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/bed3.png" class="img-fluid rounded shadow" />
+            </div>
+            <div class="swiper-slide">
+              <img src="img/bed33.png" class="img-fluid rounded shadow" />
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="client-gallery py-5">
+      <div class="container text-center mb-5">
+        <h6 class="text-primary text-uppercase">Client Gallery</h6>
+        <h1 class="display-5">Our Real Work + Happy Clients</h1>
+      </div>
+
+      <!-- Office Interiors -->
+      <div class="container mb-5">
+        <h2 class="text-center mb-4">🏢 Home-Tv Interiors</h2>
+        <div class="row g-4">
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/tv-wall.png"
+                alt="Office Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Rahul Verma</h5>
+                <p>
+                  "Amazing transformation! The space feels vibrant and
+                  functional. Highly recommended."
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/tv-wall1.png"
+                alt="Office Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Shalini Mehta</h5>
+                <p>
+                  "They turned our dull office into a creative hub! Love the
+                  design and details."
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/tv-wall2.png"
+                alt="Office Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Rahul Verma</h5>
+                <p>
+                  "Amazing transformation! The space feels vibrant and
+                  functional. Highly recommended."
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/tv-wall3.png"
+                alt="Office Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Rahul Verma</h5>
+                <p>
+                  "Amazing transformation! The space feels vibrant and
+                  functional. Highly recommended."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home Interiors -->
+      <div class="container">
+        <h2 class="text-center mb-4">🏠 Home Interiors</h2>
+        <div class="row g-4">
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/almari2.png"
+                alt="Home Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Neha & Arjun</h5>
+                <p>
+                  "Our home feels like a dream now. Every corner is thoughtful
+                  and stylish."
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 fade-in">
+            <div class="gallery-card">
+              <img
+                src="img/almari2.png"
+                alt="Home Interior"
+                class="img-fluid rounded shadow"
+              />
+              <div class="testimonial mt-3">
+                <h5>Mrs. Joshi</h5>
+                <p>
+                  "The kitchen and bedroom turned out beyond expectations. Thank
+                  you for your magic!"
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Start -->
+    <!-- <div id="products" class="container-fluid py-5 mb-15 mb-md-5 mb-lg-5  ">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-6 col-md-8 col text-center mb-4">
+                    <h6 class="text-primary font-weight-normal text-uppercase mb-3">Our Products</h6>
+                    <h1 class="mb-4">Some Of Our Awesome Home Designing Products</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-2">
+                    <ul class="list-inline mb-4" id="portfolio-flters">
+                        <li class="btn btn-outline-primary m-1 active"  data-filter="*">All</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".first">Sofe</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".second">Front Table</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".third">Wardrobes</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".fourth">Chairs</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".fifth">Workstations</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".sixth">Kitchen Trollies</li>
+                        <li class="btn btn-outline-primary m-1" data-filter=".sevan">Beds</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row mx-1 portfolio-container">
+               
+
+
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item first">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/sofa2.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item second">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/table1.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/table1.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item third">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/almari1.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/almari1.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fourth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/chair1.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/chair1.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fifth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/work11.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/work11.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sixth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/trolly11.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/trolly11.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sevan">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/bed2.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/bed1.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item first">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/sofa3.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/sofa3.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item second">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/portfolio-6.jpg" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-5.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item third">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/almari2.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-6.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fourth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/chair2.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fifth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/work22.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sixth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/trolly22.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/trolly22.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sevan">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/bed1.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/bed2.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item first">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/sofa4.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item second">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/table3.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-5.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item third">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/almari3.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-6.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fourth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/chair3.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item fifth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/work33.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sixth">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/trolly33.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/trolly33.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 p-0 portfolio-item sevan">
+                    <div class="position-relative overflow-hidden">
+                        <div class="portfolio-img d-flex align-items-center justify-content-center">
+                            <img class="img-fluid" src="img/bed3.png" alt="">
+                        </div>
+                        <div class="portfolio-text bg-secondary d-flex flex-column align-items-center justify-content-center">
+                            <h4 class="text-white mb-4">Products</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a class="btn btn-outline-primary m-1" href="">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                                <a class="btn btn-outline-primary m-1" href="img/bed3.png" data-lightbox="portfolio">
+                                    <i class="fa fa-eye"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div> -->
+    <!-- Projects End -->
+
+    <!-- Customization Section -->
+    <!-- <div class="container py-5" id="customization">
+    <h2 class="text-center mb-5 section-title" data-aos="fade-up">Customize Your Home/Office</h2>
+    <div class="row">
+  
+
+      <div class="col-md-3 mb-4" data-aos="fade-up">
+        <div class="bg-light p-4 rounded shadow-sm custom-card">
+          <h4 class="text-primary mb-3"><i class="fa-solid fa-couch item-icon"></i>Hall</h4>
+          <ul class="list-unstyled">
+            <li><input type="checkbox" class="item" value="Sofa Set"> Sofa Set</li>
+            <li><input type="checkbox" class="item" value="Center Table"> Center Table</li>
+            <li><input type="checkbox" class="item" value="TV Unit"> TV Unit</li>
+          </ul>
+        </div>
+      </div>
+  
+    
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="bg-light p-4 rounded shadow-sm custom-card">
+          <h4 class="text-primary mb-3"><i class="fa-solid fa-bed item-icon"></i>Bedroom</h4>
+          <ul class="list-unstyled">
+            <li><input type="checkbox" class="item" value="Bed"> Bed</li>
+            <li><input type="checkbox" class="item" value="Wardrobe"> Wardrobe</li>
+            <li><input type="checkbox" class="item" value="Side Table"> Side Table</li>
+          </ul>
+        </div>
+      </div>
+  
+     
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="bg-light p-4 rounded shadow-sm custom-card">
+          <h4 class="text-primary mb-3"><i class="fa-solid fa-kitchen-set item-icon"></i>Kitchen</h4>
+          <ul class="list-unstyled">
+            <li><input type="checkbox" class="item" value="Modular Trolley"> Modular Trolley</li>
+            <li><input type="checkbox" class="item" value="Cabinets"> Cabinets</li>
+            <li><input type="checkbox" class="item" value="Chimney"> Chimney</li>
+          </ul>
+        </div>
+      </div>
+  
+  
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="bg-light p-4 rounded shadow-sm custom-card">
+          <h4 class="text-primary mb-3"><i class="fa-solid fa-briefcase item-icon"></i>Office</h4>
+          <ul class="list-unstyled">
+            <li><input type="checkbox" class="item" value="Office Desk"> Office Desk</li>
+            <li><input type="checkbox" class="item" value="Ergonomic Chair"> Ergonomic Chair</li>
+            <li><input type="checkbox" class="item" value="Wall Shelves"> Wall Shelves</li>
+          </ul>
+        </div>
+      </div>
+  
+    </div>
+  
+   
+    <div class="row mt-4" data-aos="fade-up">
+      <div class="col-md-12">
+        <label><strong>Other Requirements:</strong></label>
+        <textarea id="otherText" class="form-control" rows="3" placeholder="Mention anything else you'd like..."></textarea>
+      </div>
+    </div>
+  
+
+    <div class="text-center mt-5" data-aos="zoom-in">
+      <button onclick="sendToWhatsApp()" class="whatsapp-btn"><i class="fab fa-whatsapp me-2"></i>Send via WhatsApp</button>
+    </div>
+  </div>
+       -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white py-5 px-sm-3 mt-5 px-md-5">
+      <div class="row pt-5">
+        <!-- Contact Info -->
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h4 class="text-primary mb-4">Get In Touch</h4>
+          <p>
+            <i class="fa fa-map-marker-alt mr-2"></i>Sr.No. 14, Near Sai
+            Industries, Gujarwadi Road,Mangadewadi, Katraj, Pune
+          </p>
+          <p><i class="fa fa-phone-alt mr-2"></i>+91 98814 03562</p>
+          <p><i class="fa fa-envelope mr-2"></i>aradhya.om27@gmail.com</p>
+          <div class="d-flex justify-content-start mt-4">
+            <a
+              class="btn btn-outline-light rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="#"
+              ><i class="fab fa-twitter"></i
+            ></a>
+            <a
+              class="btn btn-outline-light rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="#"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              class="btn btn-outline-light rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="#"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a
+              class="btn btn-outline-light rounded-circle text-center mr-2 px-0"
+              style="width: 38px; height: 38px"
+              href="#"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h4 class="text-primary mb-4">Quick Links</h4>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="index.html"
+              ><i class="fa fa-angle-right mr-2"></i>Home</a
+            >
+            <a class="text-white mb-2" href="#abouts"
+              ><i class="fa fa-angle-right mr-2"></i>About Us</a
+            >
+            <a class="text-white mb-2" href="#products"
+              ><i class="fa fa-angle-right mr-2"></i>Our Products</a
+            >
+            <a class="text-white" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Contact Us</a
+            >
+          </div>
+        </div>
+
+        <!-- <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+            <input type="hidden" name="access_key" value="48ef3994-1bba-49c4-ab08-70e6382eca64">
+            <input type="hidden" name="website_source" value="Startup-Booster">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="number" name="number" placeholder="Your Number" required>
+            <textarea name="message" placeholder="Your Message" required></textarea> 
+            <button type="submit">Send Message</button> -->
+
+        <!-- Client Inquiry Form (Now in 3rd Column) -->
+        <div class="col-lg-6 col-md-12 mb-5">
+          <h4 class="text-primary mb-4">Client Inquiry</h4>
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input
+              type="hidden"
+              name="access_key"
+              value="c7c67110-a0c8-4985-b387-9ed83a7338a8"
+            />
+            <input
+              type="hidden"
+              name="website_source"
+              value="Aaradhya-Furniture"
+            />
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <input
+                  type="text"
+                  class="form-control border-0"
+                  name="Name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group col-md-6">
+                <input
+                  type="tel"
+                  class="form-control border-0"
+                  name="Number"
+                  placeholder="Contact Number"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <input
+                type="email"
+                class="form-control border-0"
+                name="Email"
+                placeholder="Your Email"
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                name="subjact"
+                placeholder="subjact "
+                class="form-control border-0"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                name="Interested"
+                class="form-control border-0"
+                placeholder="Interested Product / Interior"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <textarea
+                class="form-control border-0"
+                name="Message"
+                rows="3"
+                placeholder="Any Message or Requirement"
+              ></textarea>
+            </div>
+            <div>
+              <button
+                class="btn btn-lg btn-primary btn-block border-0"
+                type="submit"
+              >
+                Submit Inquiry
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="container border-top border-secondary pt-5">
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-white font-weight-bold" href="#">Aaradhya Furniture</a
+          >. All Rights Reserved. Designed by
+          <a
+            class="text-white font-weight-bold"
+            href="https://tekintrainnovations.com/"
+            >Tekintra Innovations</a
+          >
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script>
+      AOS.init();
+    </script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      const swiperList = document.querySelectorAll(".mySwiper");
+      swiperList.forEach((el) => {
+        new Swiper(el, {
+          slidesPerView: 2,
+          spaceBetween: 20,
+          navigation: {
+            nextEl: el.querySelector(".swiper-button-next"),
+            prevEl: el.querySelector(".swiper-button-prev"),
+          },
+          breakpoints: {
+            768: { slidesPerView: 3 },
+            992: { slidesPerView: 4 },
+          },
+        });
+      });
+
+      const faders = document.querySelectorAll(".fade-in");
+      const appearOptions = { threshold: 0.2 };
+
+      const appearOnScroll = new IntersectionObserver(function (
+        entries,
+        observer
+      ) {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      appearOptions);
+
+      faders.forEach((fader) => appearOnScroll.observe(fader));
+
+      // whatsapp
+
+      function sendToWhatsApp() {
+        const items = document.querySelectorAll(".item:checked");
+        let message =
+          "Hi, I want to customize my home/office with the following items:\n";
+
+        items.forEach((item) => {
+          message += `- ${item.value}\n`;
+        });
+
+        const otherText = document.getElementById("otherText").value;
+        if (otherText.trim() !== "") {
+          message += "\nOther Requirements:\n" + otherText;
+        }
+
+        const encodedMessage = encodeURIComponent(message);
+        const phoneNumber = "918962551456"; // Replace with your WhatsApp number
+        const url = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+        window.open(url, "_blank");
+      }
+    </script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <script src="mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
